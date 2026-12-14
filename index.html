@@ -170,6 +170,7 @@ body.pres #pbar{display:flex;position:fixed;bottom:14px;inset-inline:0;justify-c
 <section id="hero" class="stage c-sky"><span class="orb" style="width:420px;height:420px;background:#FFC2D0;top:-120px;inset-inline-start:-80px"></span><span class="orb" style="width:380px;height:380px;background:#B9F0E3;top:180px;inset-inline-end:-120px"></span><span class="orb" style="width:300px;height:300px;background:#D9CFFF;bottom:-100px;inset-inline-start:30%"></span><div class="wrap">
  <h1>كل <span class="num" id="hh">17</span> ساعة يموت إنسان على الطريق في المملكة <small id="hper" style="display:block;font-size:.4em;color:var(--mute);font-weight:500;margin-top:6px"></small></h1>
  <p class="lead" id="lead"></p>
+ <div class="ctabs yr"><label>من سنة <select class="ysel ra"></select></label><label>إلى سنة <select class="ysel rb"></select></label></div>
  <div class="tabs" id="gtabs" role="group" aria-label="تجميع الوفيات"></div>
  <div class="dotsbox" id="dots" role="img" aria-label="نقاط الوفيات في الفترة المختارة، مجمعة حسب الفئة المختارة"></div>
  <div class="callout">
@@ -186,6 +187,7 @@ body.pres #pbar{display:flex;position:fixed;bottom:14px;inset-inline:0;justify-c
 
 <section id="full" class="stage c-white"><div class="wrap">
  <div class="sec-head"><h2>الصورة الكاملة: حوادث وإصابات ووفيات (<span id="fulltime">2025</span>)</h2><p>الوفيات قمة الهرم، وتحتها آلاف المصابين، ثم نحو مئتي ألف حادث في العام. وبين 2015 و2025 ارتفع عدد الحوادث بنحو 69%، وانخفض عدد الوفيات بنحو 16%.</p></div>
+ <div class="ctabs yr"><label>من سنة <select class="ysel ra"></select></label><label>إلى سنة <select class="ysel rb"></select></label></div>
  <div class="kcards" id="kcards"></div>
  <div class="grid2" style="grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)">
   <div class="panel"><h3 style="font-size:1.2rem">المؤشرات منذ 2015 (2015 = 100)</h3><p class="note" style="margin:4px 0 8px">مقياس موحد لمقارنة اتجاهات مقاييس مختلفة الحجم.</p><div class="chartwrap" id="idxwrap"><svg id="idx" viewBox="0 0 640 400" width="100%" role="img" aria-label="الحوادث والإصابات والوفيات والمركبات مقابل 2015"></svg><div class="tip" id="idxtip"></div></div><div class="legend" id="idxleg"></div></div>
@@ -200,6 +202,7 @@ body.pres #pbar{display:flex;position:fixed;bottom:14px;inset-inline:0;justify-c
 
 <section id="years" class="stage c-sun"><div class="wrap">
  <div class="sec-head"><h2>كل سنة بسنتها: 2015 إلى 2025</h2><p>اختر السنة من الشريط الثابت أعلى الصفحة فتتغير معها أرقام المنصة كلها، أو اختر «المجموع الكلي» للفترة بأكملها. ويعرض الجدول أدناه السنوات كلها معًا.</p></div>
+ <div class="ctabs yr"><label>من سنة <select class="ysel ra"></select></label><label>إلى سنة <select class="ysel rb"></select></label></div>
  <div class="panel"><div class="ykc" id="ykc"></div><div class="scroll"><table id="ytbl" class="dt"></table></div>
   <p class="note" id="ynote" style="margin-top:8px"></p></div>
 </div></section>
@@ -220,6 +223,7 @@ body.pres #pbar{display:flex;position:fixed;bottom:14px;inset-inline:0;justify-c
 
 <section id="where" class="stage c-blush"><div class="wrap">
  <div class="sec-head"><h2>أين تقع الوفيات والحوادث والإصابات؟</h2><p>تسجل العاصمة أكبر عدد من الوفيات والحوادث، غير أن العقبة والطفيلة ومعان هي الأعلى معدلًا قياسًا إلى عدد السكان. بدّل المقياس بين الوفيات والحوادث والمصابين، ثم اضغط على أي محافظة.</p></div>
+ <div class="ctabs yr"><label>من سنة <select class="ysel ra"></select></label><label>إلى سنة <select class="ysel rb"></select></label></div>
  <div class="grid2" style="grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)">
   <div class="panel"><div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:8px"><span class="note" id="mapttl" style="font-weight:700"></span><div class="tabs" id="mtabs"></div></div><svg id="mapsvg" role="img" aria-label="خريطة المحافظات" width="100%"></svg><div class="ramp"></div><div class="rampl"><span id="rl0"></span><span id="rl1"></span></div></div>
   <div class="panel" id="gpanel"></div>
@@ -230,6 +234,7 @@ body.pres #pbar{display:flex;position:fixed;bottom:14px;inset-inline:0;justify-c
 
 <section id="when" class="stage c-lilac"><div class="wrap">
  <div class="sec-head"><h2>متى ومع من؟ (وفيات وحوادث ومصابون)</h2><p>يقع نحو نصف الوفيات بعد المغيب، وتظهر المركبات الثقيلة في الوفيات بأكثر من حصتها في الأسطول.</p></div>
+ <div class="ctabs yr"><label>من سنة <select class="ysel ra"></select></label><label>إلى سنة <select class="ysel rb"></select></label></div>
  <div class="grid2" style="grid-template-columns:minmax(0,1fr) minmax(0,1fr)">
   <div class="panel"><h3 style="font-size:1.2rem;margin-bottom:8px" id="clockttl">حسب ساعة اليوم</h3><div class="tabs" id="ctabs" style="margin-bottom:6px"></div><div class="chartwrap" id="clockwrap"><svg id="clock" viewBox="0 0 520 520" width="100%" role="img" aria-label="الوفيات حسب ساعات اليوم"></svg><div class="tip" id="clocktip"></div></div>
    <details><summary>عرض الأرقام كجدول</summary><div class="scroll"><table id="clocktbl"></table></div></details></div>
@@ -240,6 +245,7 @@ body.pres #pbar{display:flex;position:fixed;bottom:14px;inset-inline:0;justify-c
 
 <section id="factors" class="stage c-sky"><div class="wrap">
  <div class="sec-head"><h2>المستكشف الشامل: كل المحاور وكل السنوات</h2><p>اختر المحور: المركبة أو السائق أو خطأ السائق أو الطريق أو الزمن أو المكان. وتُعرض الأرقام للفترة المختارة في الشريط الثابت أعلى الصفحة، مع اتجاه كل فئة منذ 2015.</p></div>
+ <div class="ctabs yr"><label>من سنة <select class="ysel ra"></select></label><label>إلى سنة <select class="ysel rb"></select></label></div>
  <div class="panel"><div class="ctabs" id="ftabs" role="group" aria-label="المحور"></div><div class="ctabs" id="fmtabs" role="group" aria-label="المقياس"></div><div class="ctabs" id="fview" role="group" aria-label="طريقة العرض"></div>
   <p class="note" id="fnote" style="margin:0 0 8px"></p><div id="fcheck" class="note" style="margin:0 0 10px;font-weight:600"></div><div class="legend" id="fleg" style="margin:0 0 8px"></div><div id="frows"></div>
   <details><summary>عرض الأرقام كجدول</summary><div class="scroll"><table id="ftbl"></table></div></details></div>
@@ -299,17 +305,22 @@ const svgNS='http://www.w3.org/2000/svg';
 
 $$('.motlogo,.hlogo').forEach(i=>i.src=LOGO);
 /* ========== TIME ENGINE ========== */
-const YRS=Array.from({length:11},(_,i)=>2015+i);let TT=2025;const TSUB=[];const onTime=f=>TSUB.push(f);
-const TL=()=>TT==='all'?'المجموع الكلي 2015–2025':String(TT);
-const TPER=()=>TT==='all'?'خلال 2015–2025':'في '+TT;
-const tv=arr=>TT==='all'?arr.reduce((s,v)=>s+(v||0),0):((arr[TT-2015])||0);
+const YRS=Array.from({length:11},(_,i)=>2015+i);let TT=2025,RA=2015,RB=2025;const YA=()=>YRS.filter(y=>y>=RA&&y<=RB),NY=()=>RB-RA+1,FULL=()=>RA===2015&&RB===2025;const TSUB=[];const onTime=f=>TSUB.push(f);
+const TL=()=>TT==='all'?(FULL()?'المجموع الكلي 2015–2025':`${RA}–${RB}`):String(TT);
+const TPER=()=>TT==='all'?`خلال ${RA}–${RB}`:'في '+TT;
+const tv=arr=>TT==='all'?arr.reduce((s,v,i)=>s+((2015+i>=RA&&2015+i<=RB)?(v||0):0),0):((arr[TT-2015])||0);
 const rv=(r,m)=>m==='inj'?tv(r.s)+tv(r.m)+tv(r.p):tv(r[m]);
 const NK={d:'d',a:'ia',inj:'inj',s:'s',m:'m',p:'p',tot:'tot',cost:'cost'};
-const NATV=k=>TT==='all'?YRS.reduce((s,y)=>s+(A.years[y][NK[k]||k]||0),0):A.years[TT][NK[k]||k];
+const NATV=k=>TT==='all'?YA().reduce((s,y)=>s+(A.years[y][NK[k]||k]||0),0):A.years[TT][NK[k]||k];
 let tplayTimer=null;
-function setTime(t){TT=t;$$('#tchips .tab').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===String(TT)));const on=$('#tchips .tab[aria-pressed=true]');if(on&&on.scrollIntoView)on.scrollIntoView({block:'nearest',inline:'nearest'});TSUB.forEach(f=>f())}
+function setTime(t,a,b){TT=t;if(t==='all'){RA=a||2015;RB=b||2025}else{RA=RB=t}syncSel();$$('#tchips .tab').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===(TT==='all'?(FULL()?'all':'x'):String(TT))));const on=$('#tchips .tab[aria-pressed=true]');if(on&&on.scrollIntoView)on.scrollIntoView({block:'nearest',inline:'nearest'});TSUB.forEach(f=>f())}
 $('#tchips').innerHTML=[['all','المجموع الكلي 2015–2025']].concat(YRS.map(y=>[String(y),String(y)])).map(a=>`<button class="tab" type="button" data-t="${a[0]}" aria-pressed="${a[0]===String(TT)}">${a[1]}</button>`).join('');
 $('#tchips').onclick=e=>{const b=e.target.closest('[data-t]');if(!b)return;stopPlay();setTime(b.dataset.t==='all'?'all':+b.dataset.t)};
+
+function syncSel(){$$('select.ra').forEach(e=>e.value=RA);$$('select.rb').forEach(e=>e.value=RB)}
+(function(){const o=YRS.map(y=>`<option value="${y}">${y}</option>`).join('');$$('select.ra,select.rb').forEach(e=>e.innerHTML=o);syncSel();
+ const ch=(w,v)=>{stopPlay();let x=w==='a'?+v:RA,y=w==='b'?+v:RB;if(w==='a'&&x>y)y=x;if(w==='b'&&y<x)x=y;if(x===y)setTime(x);else setTime('all',x,y)};
+ $$('select.ra').forEach(e=>e.onchange=()=>ch('a',e.value));$$('select.rb').forEach(e=>e.onchange=()=>ch('b',e.value))})();
 function stopPlay(){if(tplayTimer){clearInterval(tplayTimer);tplayTimer=null}$('#tplay').textContent='تشغيل';$('#tplay').setAttribute('aria-pressed','false')}
 $('#tplay').onclick=()=>{if(tplayTimer){stopPlay();return}$('#tplay').textContent='إيقاف';$('#tplay').setAttribute('aria-pressed','true');let y=2014;tplayTimer=setInterval(()=>{y++;if(y>2025){stopPlay();setTime(2025);return}setTime(y)},1300)};
 
@@ -367,7 +378,7 @@ function tabsHero(){const t=$('#gtabs');t.innerHTML=Object.entries(GROUPS).map((
   t.onclick=e=>{const b=e.target.closest('[data-k]');if(!b)return;gk=b.dataset.k;focus=0;hot=null;tabsHero();paint(false);$('#insight').innerHTML=GROUPS[gk].txt(GROUPS[gk].cats)}}
 function setHero(first){
   buildGroups();const tot=NATV('d');
-  $('#hh').textContent=fmt(TT==='all'?8760*11/tot:8760/tot,TT==='all'?1:0);$('#hper').textContent=TT==='all'?'متوسط 2015–2025':'بحسب وفيات '+TT;
+  $('#hh').textContent=fmt(TT==='all'?8760*NY()/tot:8760/tot,TT==='all'?1:0);$('#hper').textContent=TT==='all'?'متوسط '+RA+'–'+RB:'بحسب وفيات '+TT;
   $('#lead').textContent=`${fmt(tot)} وفاة ${TPER()} بحسب إدارة السير. كل نقطة أدناه ${UNIT>1?'تمثل '+UNIT+' أشخاص':'إنسان'}. اختر زاوية النظر لترى من هم، وأين، ومتى.`;
   tabsHero();$('#insight').innerHTML=GROUPS[gk].txt(GROUPS[gk].cats);
   requestAnimationFrame(()=>requestAnimationFrame(()=>paint(first)));
@@ -385,9 +396,9 @@ const SEV=[['p','إصابات بسيطة','#F4A9BB'],['m','إصابات متوس
     const all=TT==='all',cur=k=>NATV(k),prev=k=>(!all&&TT>2015)?A.years[TT-1][NK[k]||k]:null;
     const L=[['حادث مروري','tot','#7B6DF0','كل الحوادث المسجلة بما فيها الأضرار المادية'],['حادث إصابات بشرية','ia','#F2A100','حوادث نتج عنها إصابة أو وفاة'],['مصاب','inj','#10B79E','بسيطة ومتوسطة وبليغة'],['وفاة','d','#EE3F68','في حوادث '+(TT==='all'?'2015–2025':TT)]];
     $('#kcards').innerHTML=L.map(([n,k,c,s])=>{const v=cur(k),p=prev(k);let ch;
-      if(all)ch=`متوسط سنوي: <b class="num">${fmt(v/11)}</b>`;else if(p){const x=(v/p-1)*100;ch=`مقابل ${TT-1}: <span class="chg" style="color:${x<0?'var(--teal-t)':(k==='d'?'var(--rose-t)':'var(--ink)')}">${(x>0?'+':'−')+fmt(Math.abs(x),1)}%</span>`}else ch='سنة الأساس';
+      if(all)ch=`متوسط سنوي: <b class="num">${fmt(v/NY())}</b>`;else if(p){const x=(v/p-1)*100;ch=`مقابل ${TT-1}: <span class="chg" style="color:${x<0?'var(--teal-t)':(k==='d'?'var(--rose-t)':'var(--ink)')}">${(x>0?'+':'−')+fmt(Math.abs(x),1)}%</span>`}else ch='سنة الأساس';
       return `<div class="kc" style="--c:${c}"><span class="num">${fmt(v)}</span><b>${n}</b><small>${s}</small><small>${ch}</small></div>`}).join('');
-    $('#fulltime').textContent=TT==='all'?'2015–2025':TT;
+    $('#fulltime').textContent=TT==='all'?RA+'–'+RB:TT;
   }
   drawCards();onTime(drawCards);
   /* indexed lines */
@@ -459,7 +470,7 @@ const SEV=[['p','إصابات بسيطة','#F4A9BB'],['m','إصابات متوس
 /* ========== YEAR BY YEAR ========== */
 (function(){
   const Y=A.years;
-  const sum=f=>YRS.reduce((s,y)=>s+(f(String(y))||0),0);
+  const sum=f=>YA().reduce((s,y)=>s+(f(String(y))||0),0);
   const rate=k=>Y[k].d/Y[k].pop*1e5,rvh=k=>Y[k].d/Y[k].veh*1e4,mm=k=>Y[k].resp==null?null:Y[k].resp/60;
   const C=[['الحوادث المرورية',k=>Y[k].tot,0,1,'#7B6DF0','تشمل الأضرار المادية'],['حوادث الإصابات',k=>Y[k].ia,0,1,'#F2A100','نتج عنها إصابة أو وفاة'],['المصابون',k=>Y[k].inj,0,1,'#10B79E',null],['الوفيات',k=>Y[k].d,0,1,'#EE3F68',null],['وفيات لكل 100 ألف نسمة',rate,2,1,'#EE3F68',null],['وفيات لكل 10 آلاف مركبة',rvh,2,1,'#EE3F68',null],['المركبات المسجلة',k=>Y[k].veh,0,0,'#565B8F',null],['السكان',k=>Y[k].pop,0,0,'#565B8F',null],['كلفة الحوادث (مليون د.أ)',k=>Y[k].cost,0,1,'#A86A00',null],['زمن الاستجابة (دقيقة)',mm,1,1,'#067A68','منشور من 2022']];
   const AG=[k=>sum(z=>Y[z].tot),k=>sum(z=>Y[z].ia),k=>sum(z=>Y[z].inj),k=>sum(z=>Y[z].d),k=>sum(z=>Y[z].d)/sum(z=>Y[z].pop)*1e5,k=>sum(z=>Y[z].d)/sum(z=>Y[z].veh)*1e4,k=>Y[2025].veh,k=>Y[2025].pop,null,null];
@@ -468,7 +479,7 @@ const SEV=[['p','إصابات بسيطة','#F4A9BB'],['m','إصابات متوس
   function draw(){
     const all=TT==='all',y=all?2025:TT,k=String(y),p=String(y-1);
     $('#ykc').innerHTML=C.map(([n,f,d,bad,col,sub],i)=>{let v,ch='<small>—</small>',s2=sub||'';
-      if(all){v=AG[i]?AG[i]():null;s2=AGN[i]||TL();ch=(i<4)?`<small>متوسط سنوي: <b class="num">${fmt(v/11)}</b></small>`:''}
+      if(all){v=AG[i]?AG[i]():null;s2=AGN[i]||TL();ch=(i<4)?`<small>متوسط سنوي: <b class="num">${fmt(v/NY())}</b></small>`:''}
       else{v=f(k);const pv=y>2015?f(p):null;
         if(v==null)ch='<small>غير منشور</small>';else if(pv!=null&&pv>0){const c=(v/pv-1)*100,up=c>0,cl=!bad?'var(--mute)':(up?'var(--rose-t)':'var(--teal-t)');ch=`<small>عن ${y-1}: <span class="chg" style="color:${cl}">${up?'▲':'▼'} ${fmt(Math.abs(c),1)}%</span></small>`}
         if(i===2)s2=`بسيطة ${fmt(Y[k].p)} · متوسطة ${Y[k].m?fmt(Y[k].m):'—'} · بليغة ${fmt(Y[k].s)}`;if(i===8&&y>=2024)s2='منهجية جديدة، لا تُقارن بما قبلها'}
@@ -562,7 +573,7 @@ const SEV=[['p','إصابات بسيطة','#F4A9BB'],['m','إصابات متوس
 
 /* ========== COMPARE TWO YEARS ========== */
 (function(){
-  const EX=A.ex,Y=A.years;const pubY=(D,i)=>D.rows.some(([n,r])=>r.d[i]+r.s[i]+r.m[i]+r.p[i]+r.a[i]>0);let ya=2015,yb=2025,dim='nat',mt='d';
+  const EX=A.ex,Y=A.years;const pubY=(D,i)=>D.rows.some(([n,r])=>r.d[i]+r.s[i]+r.m[i]+r.p[i]+r.a[i]>0);let ya=2015,yb=2025,ya0=2015,yb0=2025,dim='nat',mt='d';
   const MT={d:'الوفيات',inj:'المصابون',a:'حوادث الإصابات',s:'إصابات بليغة'};
   const val=(r,m,i)=>m==='inj'?r.s[i]+r.m[i]+r.p[i]:r[m][i];
   const DIMS=[['nat','المؤشرات الوطنية'],['veh','المركبات'],['drv','السائقون'],['error','أخطاء السائقين'],['type','نوع الحادث'],['user','مستخدم الطريق'],['age','العمر'],['gov','المحافظة'],['hour','الساعة'],['day','اليوم'],['month','الشهر'],['speed','السرعة'],['light','الإضاءة'],['weather','الطقس'],['surface','سطح الطريق']];
@@ -581,7 +592,10 @@ const SEV=[['p','إصابات بسيطة','#F4A9BB'],['m','إصابات متوس
     $('#cnote').textContent='كل رقم لسنته وحدها. الأسطر الملونة: الفاتح للسنة الأولى والغامق للثانية. فئة «متوسطة» غير منشورة قبل 2018. كلفة 2024 و2025 بمنهجية جديدة.';
   }
   function dimv(){
-    let rows,note='';const i=ya-2015,j=yb-2015;
+    let rows,note='';let adj='';
+    {ya=ya0;yb=yb0;let f=2015,l=2025;if(dim==='veh')f=2017;else if(dim==='drv')f=2016;else if(EX[dim]){const D=EX[dim];f=[2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025].find(y=>pubY(D,y-2015))||2015;l=D.last}
+      const cl=y=>Math.min(l,Math.max(f,y)),na=cl(ya),nb=cl(yb);if(na!==ya||nb!==yb){adj=`عُدّلت السنتان تلقائيًّا إلى ${na} و${nb} لأن هذا التفصيل منشور من ${f} إلى ${l} فقط. `;ya=na;yb=nb}$('#ca').value=ya;$('#cb').value=yb}
+    const i=ya-2015,j=yb-2015;
     if(dim==='veh'){rows=Object.entries(A.vx).filter(([n,o])=>n!=='غير محدد'&&(o.i[i]!=null||o.i[j]!=null)).map(([n,o])=>({n,a:o.i[i]||0,b:o.i[j]||0}));note='عدد المركبات المشاركة في الحوادث (منشور من 2017).'}
     else if(dim==='drv'){const key=b=>b.startsWith('أقل')?0:b.startsWith('غير')?999:parseInt(b);rows=Object.keys(A.dx.inv).sort((a,b)=>key(a)-key(b)).map(n=>({n,a:A.dx.inv[n][i]||0,b:A.dx.inv[n][j]||0,nat:1}));note='السائقون المشاركون حسب العمر (منشور من 2016).'}
     else{const D=EX[dim];if(ya>D.last||yb>D.last||!pubY(D,i)||!pubY(D,j)){$('#crows').innerHTML=`<p class="note" style="padding:20px;text-align:center">هذا التفصيل منشور من ${[2015,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025].find(y=>pubY(D,y-2015))} إلى ${D.last} فقط. اختر سنتين ضمن هذه الفترة.</p>`;$('#ctbl').innerHTML='';$('#cleg').innerHTML='';return}
@@ -591,7 +605,7 @@ const SEV=[['p','إصابات بسيطة','#F4A9BB'],['m','إصابات متوس
     $('#cleg').innerHTML=`<span><i class="sw" style="background:#B9B3F7"></i>${ya}</span><span><i class="sw" style="background:#7B6DF0"></i>${yb}</span>`;
     $('#crows').innerHTML=rows.map(r=>{const x=pc(r.a,r.b);const up=r.b>r.a;return `<div class="cmprow"><b>${bd(r.n)}</b><div><div class="xbar" style="margin-bottom:3px"><i style="width:${r.a/mx*100}%;background:#B9B3F7"></i></div><div class="xbar"><i style="width:${r.b/mx*100}%;background:#7B6DF0"></i></div></div><small><b class="num" style="font-size:1.05rem;color:var(--ink)">${two(r.a,r.b)}</b><br>الفرق ${dl(r.a,r.b)} (${sg(x)})</small></div>`}).join('')+`<div class="cmprow" style="border:0"><b>المجموع</b><div></div><small><b class="num" style="font-size:1.05rem;color:var(--ink)">${two(ta,tb)}</b><br>الفرق ${dl(ta,tb)} (${sg(pc(ta,tb))})</small></div>`;
     $('#ctbl').innerHTML=`<tr><th>الفئة</th><th>${ya}</th><th>${yb}</th><th>الفرق</th><th>النسبة</th></tr>`+rows.map(r=>`<tr><td>${bd(r.n)}</td><td>${fmt(r.a)}</td><td>${fmt(r.b)}</td><td>${dl(r.a,r.b)}</td><td>${sg(pc(r.a,r.b))}</td></tr>`).join('');
-    $('#cnote').textContent=note+' الفاتح للسنة الأولى والغامق للثانية.'+(Math.min(ya,yb)<2018&&mt!=='d'&&!['veh','drv'].includes(dim)?' فئة «متوسطة» غير منشورة قبل 2018.':'');
+    $('#cnote').textContent=adj+note+' الفاتح للسنة الأولى والغامق للثانية.'+(Math.min(ya,yb)<2018&&mt!=='d'&&!['veh','drv'].includes(dim)?' فئة «متوسطة» غير منشورة قبل 2018.':'');
   }
   function draw(){
     $$('#cdim .tab').forEach(b=>b.setAttribute('aria-pressed',b.dataset.d===dim));
@@ -601,7 +615,7 @@ const SEV=[['p','إصابات بسيطة','#F4A9BB'],['m','إصابات متوس
   }
   const opt=v=>Array.from({length:11},(_,i)=>2015+i).map(y=>`<option value="${y}" ${y===v?'selected':''}>${y}</option>`).join('');
   $('#ca').innerHTML=opt(ya);$('#cb').innerHTML=opt(yb);
-  $('#ca').onchange=e=>{ya=+e.target.value;draw()};$('#cb').onchange=e=>{yb=+e.target.value;draw()};
+  $('#ca').onchange=e=>{ya=ya0=+e.target.value;draw()};$('#cb').onchange=e=>{yb=yb0=+e.target.value;draw()};
   $('#cdim').innerHTML=DIMS.map(a=>`<button class="tab" type="button" data-d="${a[0]}" aria-pressed="${a[0]===dim}">${a[1]}</button>`).join('');
   $('#cdim').onclick=e=>{const b=e.target.closest('[data-d]');if(!b)return;dim=b.dataset.d;draw()};
   $('#cmet').onclick=e=>{const b=e.target.closest('[data-m]');if(!b)return;mt=b.dataset.m;draw()};
