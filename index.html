@@ -11,6 +11,14 @@
 --sky:#E6ECFF;--mint:#DDF7F0;--blush:#FFE9E8;--lilac:#EDE6FF;--sun:#FFF3CF;--violet:#5B49E0;
 --f-d:'Reem Kufi','Segoe UI',Tahoma,sans-serif;--f-n:'Lalezar','Reem Kufi',Impact,sans-serif;--f-b:'IBM Plex Sans Arabic','Segoe UI',Tahoma,sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
+@media print{@page{size:A4;margin:12mm}
+ header.top,.tb,.btn,.csvb,.orb,.road,#presbtn,#themebtn,#printbtn,.tabs button:not([aria-pressed="true"]){display:none!important}
+ body,.stage,.c-sky,.c-mint,.c-blush,.c-lilac,.c-sun,.c-white{background:#fff!important}
+ .c-violet{background:#fff!important;color:#0F2747!important}.c-violet .sec-head p{color:#4B5B72!important}
+ .stage{padding:18px 0!important;break-inside:auto}.panel,.sec-head,.kc{break-inside:avoid}
+ body{font-size:13px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ details:not([open])>*:not(summary){display:none}}
+
 body{margin:0;overflow-x:clip;background:var(--sky);color:var(--ink);font:400 17px/1.75 var(--f-b);-webkit-font-smoothing:antialiased}
 h1,h2,h3{font-family:var(--f-d);font-weight:700;line-height:1.3;margin:0}
 .num{font-family:var(--f-n);font-weight:400;letter-spacing:.01em;font-variant-numeric:tabular-nums}
@@ -170,10 +178,10 @@ body.pres #pbar{display:flex;position:fixed;bottom:14px;inset-inline:0;justify-c
 <header class="top"><div class="wrap in">
  <img class="hlogo" alt="شعار وزارة النقل، المملكة الأردنية الهاشمية" width="118" height="40"><span class="hsep" aria-hidden="true"></span>
  <a class="brand" href="#hero" aria-label="أمان، الصفحة الرئيسية"><i></i>أمان<small>المنصة الوطنية الذكية للسلامة المرورية</small></a>
- <nav class="links" aria-label="أقسام المنصة"><a href="#hero">من هم؟</a><a href="#full">الصورة</a><a href="#years">سنة بسنة</a><a href="#race">سباق 2030</a><a href="#where">أين؟</a><a href="#when">متى؟</a><a href="#factors">المستكشف</a><a href="#cmp2">قارن سنتين</a><a href="#compare">المقارنة</a><a href="#plan">الخطة</a><a href="#decide">القرارات</a></nav>
+ <nav class="links" aria-label="أقسام المنصة"><a href="#hero">وفيات الحوادث</a><a href="#full">المؤشرات الوطنية</a><a href="#years">التحليل التاريخي</a><a href="#race">مسار 2030</a><a href="#where">التوزيع الجغرافي</a><a href="#when">التحليل الزمني</a><a href="#factors">المستكشف</a><a href="#cmp2">قارن سنتين</a><a href="#compare">المقارنة المعيارية</a><a href="#plan">الخطة التنفيذية</a><a href="#decide">القرارات</a></nav>
  <button class="btn" id="presbtn" type="button" aria-pressed="false">وضع العرض</button>
 </div>
-<div class="wrap tb" role="group" aria-label="الفترة الزمنية"><span class="tl">الفترة الزمنية</span><div class="tchips" id="tchips"></div><button class="tab" id="tplay" type="button" aria-pressed="false">تشغيل</button></div></header>
+<div class="wrap tb" role="group" aria-label="الفترة الزمنية"><span class="tl">الفترة الزمنية</span><div class="tchips" id="tchips"></div><button class="tab" id="tplay" type="button" aria-pressed="false">تشغيل</button><button class="tab" id="printbtn" type="button">طباعة</button></div></header>
 
 <section id="hero" class="stage c-sky"><span class="orb" style="width:420px;height:420px;background:#FFC2D0;top:-120px;inset-inline-start:-80px"></span><span class="orb" style="width:380px;height:380px;background:#B9F0E3;top:180px;inset-inline-end:-120px"></span><span class="orb" style="width:300px;height:300px;background:#D9CFFF;bottom:-100px;inset-inline-start:30%"></span><div class="wrap">
  <h1>كل <span class="num" id="hh">17</span> ساعة يموت إنسان على الطريق في المملكة <small id="hper" style="display:block;font-size:.4em;color:var(--mute);font-weight:500;margin-top:6px"></small></h1>
@@ -194,7 +202,7 @@ body.pres #pbar{display:flex;position:fixed;bottom:14px;inset-inline:0;justify-c
 
 
 <section id="full" class="stage c-white"><div class="wrap">
- <div class="sec-head"><h2>الصورة الكاملة: حوادث وإصابات ووفيات (<span id="fulltime">2025</span>)</h2><p>الوفيات قمة الهرم، وتحتها آلاف المصابين، ثم نحو مئتي ألف حادث في العام. وبين 2015 و2025 ارتفع عدد الحوادث بنحو 69%، وانخفض عدد الوفيات بنحو 16%.</p></div>
+ <div class="sec-head"><h2>المؤشرات الوطنية للسلامة المرورية: حوادث وإصابات ووفيات (<span id="fulltime">2025</span>)</h2><p>الوفيات قمة الهرم، وتحتها آلاف المصابين، ثم نحو مئتي ألف حادث في العام. وبين 2015 و2025 ارتفع عدد الحوادث بنحو 69%، وانخفض عدد الوفيات بنحو 16%.</p></div>
  <div class="ctabs yr"><label>من سنة <select class="ysel ra"></select></label><label>إلى سنة <select class="ysel rb"></select></label></div>
  <div class="kcards" id="kcards"></div>
  <div class="grid2" style="grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)">
@@ -209,7 +217,7 @@ body.pres #pbar{display:flex;position:fixed;bottom:14px;inset-inline:0;justify-c
 <div class="road"></div>
 
 <section id="years" class="stage c-sun"><div class="wrap">
- <div class="sec-head"><h2>كل سنة بسنتها: 2015 إلى 2025</h2><p>اختر السنة من الشريط الثابت أعلى الصفحة فتتغير معها أرقام المنصة كلها، أو اختر «المجموع الكلي» للفترة بأكملها. ويعرض الجدول أدناه السنوات كلها معًا.</p></div>
+ <div class="sec-head"><h2>التحليل التاريخي للمؤشرات: 2015 إلى 2025</h2><p>اختر السنة من الشريط الثابت أعلى الصفحة فتتغير معها أرقام المنصة كلها، أو اختر «المجموع الكلي» للفترة بأكملها. ويعرض الجدول أدناه السنوات كلها معًا.</p></div>
  <div class="ctabs yr"><label>من سنة <select class="ysel ra"></select></label><label>إلى سنة <select class="ysel rb"></select></label></div>
  <div class="panel"><div class="ykc" id="ykc"></div><div class="scroll"><table id="ytbl" class="dt"></table></div>
   <p class="note" id="ynote" style="margin-top:8px"></p></div>
@@ -217,20 +225,20 @@ body.pres #pbar{display:flex;position:fixed;bottom:14px;inset-inline:0;justify-c
 <div class="road"></div>
 
 <section id="race" class="stage c-mint"><div class="wrap">
- <div class="sec-head"><h2>السباق إلى 2030: كم حياة ننقذ؟</h2><p>يمثل الخط الوردي ما حدث فعلًا، ويمثل الخط الذهبي المتقطع المسار المتوقع إن استمر الاتجاه الحالي (نحو 467 وفاة في 2030). حرّك الروافع لتعرف هل نبلغ الهدف: 295 وفاة أو أقل.</p></div>
+ <div class="sec-head"><h2>المسار الاستراتيجي لتحقيق مستهدفات 2030</h2><p>يمثل الخط الوردي ما حدث فعلًا، ويمثل الخط الذهبي المتقطع المسار المتوقع إن استمر الاتجاه الحالي (نحو 467 وفاة في 2030، باستمرار انخفاض 2015–2025 البالغ 1.7% سنويًّا؛ أما استمرار انخفاض 2021–2025 البالغ 3.5% سنويًّا فيعطي نحو 426). حرّك الروافع لتعرف هل نبلغ الهدف: 295 وفاة أو أقل.</p></div>
  <div class="grid2">
   <div class="panel"><div class="chartwrap" id="racewrap"><svg id="race-svg" viewBox="0 0 960 500" width="100%" role="img" aria-label="مسار الوفيات 2015 إلى 2030 مع الهدف والسيناريو"></svg><div class="tip" id="racetip"></div></div>
    <div class="legend"><span><i style="border-color:var(--rose)"></i>الفعلي</span><span><i style="border-color:var(--amber);border-top-style:dashed"></i>المسار الحالي</span><span><i style="border-color:var(--lav);border-top-style:dotted"></i>محطات الهدف (K1)</span><span><i style="border-color:var(--teal)"></i>السيناريو المختار</span></div><div class="reads" id="reads"></div></div>
-  <div class="panel"><h3 style="font-size:1.25rem">الروافع الست</h3><p class="note" style="margin:4px 0 0">الرقم بجانب النسبة هو عدد الوفيات السنوية التي يُتوقع منعها بحلول 2030</p>
+  <div class="panel"><h3 style="font-size:1.25rem">محاور التدخل الاستراتيجي (ست روافع)</h3><p class="note" style="margin:4px 0 0">الرقم بجانب النسبة هو عدد الوفيات السنوية التي يُتوقع منعها بحلول 2030</p>
    <div class="tabs" id="presets" style="margin:12px 0 4px"></div>
    <div id="levers"></div>
-   <p class="note">الأثر الكامل لكل رافعة تقدير نموذجي يستند إلى أرقام منظمة الصحة العالمية والتجارب الدولية، وليس تنبؤًا، ويُعاير بعد قياس خطوط الأساس في 2027.</p></div>
+   <p class="note">الأثر الكامل لكل رافعة تقدير نموذجي يستند إلى أرقام منظمة الصحة العالمية والتجارب الدولية، وليس تنبؤًا، ويُعاير بعد قياس خطوط الأساس في 2027. تُجمع الروافع دون نمذجة التداخل بينها، فالمجموع الكامل (222) حدّ أعلى نظري. لم تُنمذج بعدُ تكلفة التدخلات ولا نمو السكان والمركبات ولا تحليل الحساسية، وهي من أعمال المرحلة التالية.</p></div>
  </div>
 </div></section>
 <div class="road"></div>
 
 <section id="where" class="stage c-blush"><div class="wrap">
- <div class="sec-head"><h2>أين تقع الوفيات والحوادث والإصابات؟</h2><p>تسجل العاصمة أكبر عدد من الوفيات والحوادث، غير أن العقبة والطفيلة ومعان هي الأعلى معدلًا قياسًا إلى عدد السكان. بدّل المقياس بين الوفيات والحوادث والمصابين، ثم اضغط على أي محافظة.</p></div>
+ <div class="sec-head"><h2>التوزيع الجغرافي للوفيات والحوادث والإصابات</h2><p>تسجل العاصمة أكبر عدد من الوفيات والحوادث، غير أن العقبة والطفيلة ومعان هي الأعلى معدلًا قياسًا إلى عدد السكان. بدّل المقياس بين الوفيات والحوادث والمصابين، ثم اضغط على أي محافظة.</p></div>
  <div class="ctabs yr"><label>من سنة <select class="ysel ra"></select></label><label>إلى سنة <select class="ysel rb"></select></label></div>
  <div class="grid2" style="grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)">
   <div class="panel"><div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:8px"><span class="note" id="mapttl" style="font-weight:700"></span><div class="tabs" id="mtabs"></div></div><svg id="mapsvg" role="img" aria-label="خريطة المحافظات" width="100%"></svg><div class="ramp"></div><div class="rampl"><span id="rl0"></span><span id="rl1"></span></div></div>
@@ -241,7 +249,7 @@ body.pres #pbar{display:flex;position:fixed;bottom:14px;inset-inline:0;justify-c
 <div class="road"></div>
 
 <section id="when" class="stage c-lilac"><div class="wrap">
- <div class="sec-head"><h2>متى ومع من؟ (وفيات وحوادث ومصابون)</h2><p>يقع نحو نصف الوفيات بعد المغيب، وتظهر المركبات الثقيلة في الوفيات بأكثر من حصتها في الأسطول.</p></div>
+ <div class="sec-head"><h2>التحليل الزمني وأنماط الحوادث والمشاركين</h2><p>يقع نحو نصف الوفيات في الفترة من الساعة 18:00 إلى 05:59 (فترة زمنية محددة بالساعة، لا ظروف الإضاءة وقت الحادث)، وتظهر المركبات الثقيلة في الوفيات بأكثر من حصتها في الأسطول.</p></div>
  <div class="ctabs yr"><label>من سنة <select class="ysel ra"></select></label><label>إلى سنة <select class="ysel rb"></select></label></div>
  <div style="max-width:720px;margin-inline:auto">  <div class="panel"><h3 style="font-size:1.2rem;margin-bottom:8px" id="clockttl">حسب ساعة اليوم</h3><div class="tabs" id="ctabs" style="margin-bottom:6px"></div><div class="chartwrap" id="clockwrap"><svg id="clock" viewBox="0 0 520 520" width="100%" role="img" aria-label="الوفيات حسب ساعات اليوم"></svg><div class="tip" id="clocktip"></div></div>
    <details><summary>عرض الأرقام كجدول</summary><div class="scroll"><table id="clocktbl"></table></div></details></div>
@@ -276,12 +284,12 @@ body.pres #pbar{display:flex;position:fixed;bottom:14px;inset-inline:0;justify-c
  <div class="panel"><div class="chartwrap"><svg id="cmp" viewBox="0 0 980 540" width="100%" role="img" aria-label="وفيات لكل 100 ألف: الأردن مقابل السعودية وقطر ودبي"></svg></div>
   <h3 style="font-size:1.2rem;margin:26px 0 4px">الدول العالمية الرائدة في السلامة المرورية</h3><p class="note" style="margin:0 0 8px">النرويج والسويد والمملكة المتحدة من أدنى دول العالم في معدل الوفيات. المقياس هنا من 0 إلى 7 لإظهار الفروق الصغيرة بينها وبين الأردن.</p><div class="chartwrap"><svg id="cmpb" viewBox="0 0 980 420" width="100%" role="img" aria-label="وفيات لكل 100 ألف: الأردن مقابل النرويج والسويد والمملكة المتحدة"></svg></div>
   <details><summary>عرض الأرقام ومصادرها</summary><div class="scroll"><table id="cmptbl"></table></div></details></div>
- <p class="note">الأرقام مأخوذة من مصادر رسمية ومن منظمة الصحة العالمية كما نُشرت: السعودية (منظمة الصحة العالمية، حزيران 2023)، وقطر (اللجنة الوطنية للسلامة المرورية)، ودبي (هيئة الطرق والمواصلات وشرطة دبي). وتختلف تعريفات الوفاة بين الدول، فالمقارنة استرشادية. وتقدير المنظمة للأردن (نحو 13.6) أعلى كثيرًا من الرقم الرسمي (4.27)، وهي فجوة تستوجب المطابقة. أرقام النرويج والسويد والمملكة المتحدة من تقرير منظمة النقل الدولية للسلامة المرورية 2025 (عدد الوفيات لعامي 2015 و2024)، ومعدل 2015 محسوب بقسمة الوفيات على عدد السكان التقريبي.</p>
+ <p class="note">الأرقام مأخوذة من مصادر رسمية ومن منظمة الصحة العالمية كما نُشرت: السعودية (منظمة الصحة العالمية، حزيران 2023)، وقطر (اللجنة الوطنية للسلامة المرورية)، ودبي (هيئة الطرق والمواصلات وشرطة دبي). وتختلف تعريفات الوفاة بين الدول، فالمقارنة استرشادية. وتقدير المنظمة للأردن (نحو 13.6 لعام 2021، أي نحو 1,514 وفاة) أعلى كثيرًا من الرقم الرسمي (4.27 لعام 2025، و5.33 لعام 2021 وهي سنة التقدير نفسها)، فهو تقدير نموذجي لا إحصاء مسجل، وتعريف الوفاة وسنة القياس مختلفان، والفجوة تستوجب مطابقة رسمية مع المنظمة. ودبي إمارة ومدينة، فمقارنتها بالدول استرشادية. أرقام النرويج والسويد والمملكة المتحدة من تقرير منظمة النقل الدولية للسلامة المرورية 2025 (عدد الوفيات لعامي 2015 و2024)، ومعدل 2015 محسوب بقسمة الوفيات على عدد السكان التقريبي.</p>
 </div></section>
 <div class="road"></div>
 
 <section id="plan" class="stage c-white"><div class="wrap">
- <div class="sec-head"><h2>ما الذي نفعله؟ توصيات ومؤشرات وخطة</h2><p>ترتبط كل توصية بمؤشر أداء وموعد تنفيذ. والقيم المستهدفة مقترحة، وتُعاير بعد قياس خط الأساس في 2027.</p></div>
+ <div class="sec-head"><h2>الخطة التنفيذية للسلامة المرورية: توصيات ومؤشرات وخطة</h2><p>ترتبط كل توصية بمؤشر أداء وموعد تنفيذ. والقيم المستهدفة مقترحة، وتُعاير بعد قياس خط الأساس في 2027.</p></div>
  <div class="tabs" id="ptabs" role="group" aria-label="أقسام الخطة"></div>
  <div id="pbody"></div>
 </div></section>
@@ -302,7 +310,8 @@ body.pres #pbar{display:flex;position:fixed;bottom:14px;inset-inline:0;justify-c
  <img class="motlogo"  alt="شعار وزارة النقل، المملكة الأردنية الهاشمية" width="176" height="60">
  <p>المصدر: التقارير الإحصائية السنوية لإدارة السير في مديرية الأمن العام، 2015 إلى 2025. الوفيات المعروضة هي وفيات حوادث الإصابات البشرية كما نشرتها الإدارة. السكان من التقارير نفسها.</p>
  <p>التوصيات والأهداف والأثر المقدّر مقترحات للنقاش وليست قرارات. استندنا في التصميم إلى ممارسات لوحات Vision Zero في المدن الأمريكية، ومستكشف iRAP للبنية التحتية، ومؤشر ETSC الأوروبي، وإرشادات تصميم لوحات المؤشرات الحكومية (Stephen Few وخدمة الحكومة البريطانية).</p>
- <p>أعدّه المهندس قيس قوقزة. ديسمبر 2026.</p>
+ <p>أعدّه المهندس قيس قوقزة، مدير مديرية سلامة النقل والبيئة، وزارة النقل. ديسمبر 2026.</p>
+ <p><b>حالة المنصة:</b> نموذج أولي للعرض والمراجعة، غير معتمد رسميًّا. آخر سنة بيانات منشورة: 2025. آخر تحديث للمنصة: 15 ديسمبر 2026.</p>
 </div></footer>
 <div id="pbar"><span id="pcount"></span><span>استخدم الأسهم للتنقل بين الأقسام، ومفتاح Esc للخروج</span></div>
 
@@ -524,7 +533,7 @@ const SEV=[['p','إصابات بسيطة','#F4A9BB'],['m','إصابات متوس
     const row=(a,o,tot)=>`<tr data-y="${a}" class="${a===TT?'on':''}${tot?' tot':''}"><td>${a}</td><td>${fmt(o.tot)}</td><td>${fmt(o.ia)}</td><td>${fmt(o.p)}</td><td>${o.m?fmt(o.m):'—'}</td><td>${fmt(o.s)}</td><td>${fmt(o.inj)}</td><td>${fmt(o.d)}</td><td>${tot?r1(sum(z=>Y[z].d)/sum(z=>Y[z].pop)*1e5):r1(rate(String(a)))}</td><td>${tot?r1(sum(z=>Y[z].d)/sum(z=>Y[z].veh)*1e4):r1(rvh(String(a)))}</td><td>${tot?'—':fmt(o.cost)+(a>=2024?'*':'')}</td><td>${tot||o.resp==null?'—':r1(o.resp/60,1)}</td></tr>`;
     const TOT={tot:sum(z=>Y[z].tot),ia:sum(z=>Y[z].ia),p:sum(z=>Y[z].p),m:sum(z=>Y[z].m),s:sum(z=>Y[z].s),inj:sum(z=>Y[z].inj),d:sum(z=>Y[z].d)};
     $('#ytbl').innerHTML='<tr><th>السنة</th><th>الحوادث</th><th>حوادث الإصابات</th><th>بسيطة</th><th>متوسطة</th><th>بليغة</th><th>المصابون</th><th>الوفيات</th><th>لكل 100 ألف</th><th>لكل 10 آلاف مركبة</th><th>الكلفة</th><th>الاستجابة (د)</th></tr>'+YRS.map(a=>row(a,Y[String(a)],false)).join('')+row('المجموع الكلي',TOT,true).replace('data-y="المجموع الكلي"','data-y="all"').replace('class="on tot"','class="on tot"').replace(/class="( tot)"/,'class="tot'+(all?' on':'')+'"');
-    $('#ynote').textContent='(*) كلفة 2024 و2025 بمنهجية جديدة لا تقارن بما قبلها. فئة «متوسطة» غير منشورة قبل 2018 (مجموع المصابين قبلها بسيطة وبليغة فقط). معدلا الوفيات في صف المجموع هما متوسط سنوي. الكلفة والاستجابة لا تُجمع.';
+    $('#ynote').textContent='(*) كلفة 2024 و2025 بمنهجية جديدة لا تقارن بما قبلها. فئة «متوسطة» غير منشورة قبل 2018 (مجموع المصابين قبلها بسيطة وبليغة فقط). معدلا الوفيات في صف المجموع = مجموع وفيات الفترة ÷ مجموع سكانها (أو مركباتها) × 100 ألف (أو 10 آلاف)، أي معدل موزون وليس متوسطًا حسابيًّا للسنوات. الكلفة والاستجابة لا تُجمع.';
   }
   $('#ytbl').onclick=e=>{const r=e.target.closest('tr[data-y]');if(!r)return;stopPlay();setTime(r.dataset.y==='all'?'all':+r.dataset.y)};
   draw();onTime(draw);
@@ -553,7 +562,7 @@ const SEV=[['p','إصابات بسيطة','#F4A9BB'],['m','إصابات متوس
     const mx=Math.max(...R.map(x=>Math.max(x.fs,x.is)));
     $('#frows').innerHTML=R.map(x=>{const idx=x.fs>0?x.is/x.fs:0,pd=all()?null:x.o.pd[String(TT)];return `<div class="xrow"><b>${x.n}</b><div><div class="xbar" style="margin-bottom:3px"><i style="width:${x.fs/mx*100}%;background:#B9B3F7"></i></div><div class="xbar"><i style="width:${x.is/mx*100}%;background:#EE3F68"></i></div></div><small>أسطول ${fmt(x.fs,1)}% (${fmt(x.r)}${all()?' مركبة-سنة':''}) · مشاركة ${fmt(x.is,1)}% (${fmt(x.i)})<br>المؤشر <b style="color:var(--ink)"><bdi dir="ltr">×${fmt(idx,1)}</bdi></b>${pd!=null?' · حصة الوفيات '+fmt(pd,1)+'% (مؤشر الوفيات <bdi dir="ltr">×'+fmt(pd/x.fs,1)+'</bdi>)':''}</small>${spark(x.o.i.map(v=>v||0),ix(),'#EE3F68')}</div>`}).join('');
     $('#ftbl').innerHTML='<tr><th>المركبة</th><th>الأسطول</th><th>حصة الأسطول %</th><th>مركبات مشاركة</th><th>حصة المشاركة %</th></tr>'+R.map(x=>`<tr><td>${x.n}</td><td>${fmt(x.r)}</td><td>${fmt(x.fs,1)}</td><td>${fmt(x.i)}</td><td>${fmt(x.is,1)}</td></tr>`).join('');
-    $('#fnote').textContent=TL()+': المؤشر = حصة المشاركة في الحوادث ÷ حصة الأسطول (أكبر من 1 = عبء غير متناسب). تظهر الفئات التي تبلغ حصتها 1% أو أكثر. الخط الصغير: المركبات المشاركة منذ 2017.'+(all()?' في المجموع الكلي يُجمع الأسطول عبر السنوات (مركبة-سنة) لحساب الحصص.':' حصة الوفيات منشورة لعامي 2018 و2025 فقط.');
+    $('#fnote').textContent=TL()+': المؤشر = حصة المشاركة في الحوادث ÷ حصة الأسطول (أكبر من 1 = عبء غير متناسب). تظهر الفئات التي تبلغ حصتها 1% أو أكثر. الخط الصغير: المركبات المشاركة منذ 2017. الخطورة هنا مقيسة بحصة الأسطول المسجل لا بالمسافات المقطوعة، لأنها غير منشورة.'+(all()?' في المجموع الكلي يُجمع الأسطول عبر السنوات (مركبة-سنة) لحساب الحصص.':' حصة الوفيات منشورة لعامي 2018 و2025 فقط.');
     $('#fcheck').textContent='';
   }
   function drivers(){
@@ -621,12 +630,12 @@ const SEV=[['p','إصابات بسيطة','#F4A9BB'],['m','إصابات متوس
   function nat(){
     const A_=String(ya),B_=String(yb),rate=k=>Y[k].d/Y[k].pop*1e5,rv=k=>Y[k].d/Y[k].veh*1e4;
     const L=[['الحوادث المرورية',k=>Y[k].tot,0],['حوادث الإصابات',k=>Y[k].ia,0],['المصابون',k=>Y[k].inj,0],['بسيطة',k=>Y[k].p,0],['متوسطة',k=>Y[k].m,0],['بليغة',k=>Y[k].s,0],['الوفيات',k=>Y[k].d,0],['وفيات لكل 100 ألف',rate,2],['وفيات لكل 10 آلاف مركبة',rv,2],['المركبات المسجلة',k=>Y[k].veh,0],['السكان',k=>Y[k].pop,0],['كلفة الحوادث (م.د.أ)',k=>Y[k].cost,0]];
-    const rows=L.map(([n,f,d])=>({n,a:f(A_),b:f(B_),d}));
+    const rows=L.map(([n,f,d])=>({n,a:f(A_),b:f(B_),d,nc:(n==='متوسطة'&&Math.min(ya,yb)<2018)?'فئة غير منشورة قبل 2018':(n.startsWith('كلفة')&&((ya>=2024)!==(yb>=2024)))?'منهجية احتساب مختلفة':null}));
     $('#cleg').innerHTML='';
-    $('#crows').innerHTML=rows.map(r=>{const x=r.a>0&&r.b!=null?pc(r.a,r.b):null,m=Math.max(r.a,r.b)||1;return `<div class="cmprow"><b>${r.n}</b><div><div class="xbar" style="margin-bottom:3px"><i style="width:${r.a/m*100}%;background:#B9B3F7"></i></div><div class="xbar"><i style="width:${r.b/m*100}%;background:#7B6DF0"></i></div></div><small><b class="num" style="font-size:1.05rem;color:var(--ink)">${two(r.a,r.b,r.d)}</b><br>الفرق ${dl(r.a,r.b)} (${sg(x)})</small></div>`}).join('');
+    $('#crows').innerHTML=rows.map(r=>{if(r.nc)return `<div class="cmprow"><b>${r.n}</b><div></div><small><b class="num" style="font-size:1.05rem;color:var(--ink)">${r.nc==='منهجية احتساب مختلفة'?two(r.a,r.b,r.d):'—'}</b><br>غير قابل للمقارنة: ${r.nc}</small></div>`;const x=r.a>0&&r.b!=null?pc(r.a,r.b):null,m=Math.max(r.a,r.b)||1;return `<div class="cmprow"><b>${r.n}</b><div><div class="xbar" style="margin-bottom:3px"><i style="width:${r.a/m*100}%;background:#B9B3F7"></i></div><div class="xbar"><i style="width:${r.b/m*100}%;background:#7B6DF0"></i></div></div><small><b class="num" style="font-size:1.05rem;color:var(--ink)">${two(r.a,r.b,r.d)}</b><br>الفرق ${dl(r.a,r.b)} (${sg(x)})</small></div>`}).join('');
     $('#cleg').innerHTML=`<span><i class="sw" style="background:#B9B3F7"></i>${ya}</span><span><i class="sw" style="background:#7B6DF0"></i>${yb}</span>`;
-    $('#ctbl').innerHTML=`<tr><th>المؤشر</th><th>${ya}</th><th>${yb}</th><th>الفرق</th><th>النسبة</th></tr>`+rows.map(r=>`<tr><td>${r.n}</td><td>${fmt(r.a,r.d)}</td><td>${fmt(r.b,r.d)}</td><td>${dl(r.a,r.b)}</td><td>${sg(pc(r.a,r.b))}</td></tr>`).join('');
-    $('#cnote').textContent='كل رقم لسنته وحدها. الأسطر الملونة: الفاتح للسنة الأولى والغامق للثانية. فئة «متوسطة» غير منشورة قبل 2018. كلفة 2024 و2025 بمنهجية جديدة.';
+    $('#ctbl').innerHTML=`<tr><th>المؤشر</th><th>${ya}</th><th>${yb}</th><th>الفرق</th><th>النسبة</th></tr>`+rows.map(r=>r.nc?`<tr><td>${r.n}</td><td>${r.nc==='منهجية احتساب مختلفة'?fmt(r.a,r.d):'—'}</td><td>${fmt(r.b,r.d)}</td><td colspan="2">غير قابل للمقارنة: ${r.nc}</td></tr>`:`<tr><td>${r.n}</td><td>${fmt(r.a,r.d)}</td><td>${fmt(r.b,r.d)}</td><td>${dl(r.a,r.b)}</td><td>${sg(pc(r.a,r.b))}</td></tr>`).join('');
+    $('#cnote').textContent='كل رقم لسنته وحدها. الأسطر الملونة: الفاتح للسنة الأولى والغامق للثانية. فئة «متوسطة» غير منشورة قبل 2018، وتصنيف الإصابات قبل ذلك التاريخ قد لا يطابق ما بعده. كلفة 2024 و2025 بمنهجية احتساب جديدة، فلا تُقارن بما قبلها ولا يُحسب فرقها.';
   }
   function dimv(){
     let rows,note='';let adj='';
@@ -700,7 +709,7 @@ function drawRace(){
   $('#race-svg').innerHTML=s;
   let saved=0;[2026,2027,2028,2029,2030].forEach(y=>saved+=BAU(y)-path(y));
   const ok=t<=295;
-  $('#reads').innerHTML=`<div class="read"><span class="num ${ok?'ok':'bad'} ltr">${fmt(t)}</span><small>وفاة في 2030 بهذا السيناريو</small></div><div class="read"><span class="num ${ok?'ok':'bad'}">${ok?'يتحقق':'لا يتحقق'}</span><small>هدف ≤295${ok?'':`، وينقصنا ${fmt(t-295)} وفاة`}</small></div><div class="read"><span class="num ok ltr">${fmt(saved)}</span><small>إنسان تُنقذ حياته بين 2026 و2030 قياسًا بالمسار الحالي</small></div>`;
+  $('#reads').innerHTML=`<div class="read"><span class="num ${ok?'ok':'bad'} ltr">${fmt(t)}</span><small>وفاة في 2030 بهذا السيناريو</small></div><div class="read"><span class="num ${ok?'ok':'bad'}">${ok?'يتحقق':'لا يتحقق'}</span><small>هدف ≤295${ok?'':`، وينقصنا ${fmt(t-295)} وفاة`}</small></div><div class="read"><span class="num ok ltr">≈${fmt(Math.round(saved/5)*5)}</span><small>وفاة تقريبًا يُتوقع تفاديها بين 2026 و2030 قياسًا بالمسار الحالي (تقدير نموذجي لا رقم قطعي)</small></div>`;
   const hit=$('#rhit'),cr=$('#rcross'),tip=$('#racetip'),wrap=$('#racewrap');
   hit.onpointermove=ev=>{const b=$('#race-svg').getBoundingClientRect(),k=b.width/RW;const px=(ev.clientX-b.left)/k;let y=Math.round(2015+(px-ML)/(RW-ML-MR)*15);y=Math.max(2015,Math.min(2030,y));
     cr.setAttribute('x1',rx(y));cr.setAttribute('x2',rx(y));cr.removeAttribute('display');
@@ -951,6 +960,8 @@ function pres(on){document.body.classList.toggle('pres',on);document.documentEle
 $('#presbtn').onclick=()=>pres(!document.body.classList.contains('pres'));
 addEventListener('keydown',e=>{if(!document.body.classList.contains('pres'))return;if(e.target.matches('input,select,textarea'))return;
   if(['ArrowLeft','PageDown',' '].includes(e.key)){e.preventDefault();go(ci+1)}else if(['ArrowRight','PageUp'].includes(e.key)){e.preventDefault();go(ci-1)}else if(e.key==='Escape')pres(false)});
+
+(function(){document.getElementById('printbtn').onclick=()=>window.print()})();
 </script>
 </body>
 </html>
